@@ -76,7 +76,7 @@
 				"paragraphStyle" : {
 					"__type" : "textStyle"
 				},
-				"string" : "An interesting case is [[Spotter]]. The interface resides in a dropdown and it relies on significant background processes: first for perfroming searches, and second for showing the selection preview."
+				"string" : "An interesting case is [[Spotter]]. The interface resides in a dropdown and it relies on significant background processes: first for performing searches, and second for showing the selection preview."
 			},
 			{
 				"__type" : "textSnippet",
